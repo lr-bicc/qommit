@@ -12,7 +12,9 @@ Values to enter in the Developer Dashboard. The screenshots (1280 x 800) are in 
 
 **Language:** English
 
-**Visibility:** Unlisted
+**Visibility:** Public
+
+**Store page:** https://chromewebstore.google.com/detail/qommit/aaiinhdakajnkaejhkonkhkldicdkgbh
 
 **Privacy policy URL:** https://lr-bicc.github.io/qommit/
 
