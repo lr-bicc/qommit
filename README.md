@@ -4,7 +4,7 @@ Version control for Qlik Sense apps with GitHub. Qommit is a Chrome extension wi
 
 ## Install
 
-Install Qommit from the Chrome Web Store. Then open the extension options and enter your GitHub token, your GitHub organization and your Qlik Sense server. Chrome asks you to allow access to that server.
+Install Qommit from the [Chrome Web Store](https://chromewebstore.google.com/detail/qommit/aaiinhdakajnkaejhkonkhkldicdkgbh). Then open the extension options and enter your GitHub token, your GitHub organization and your Qlik Sense server. Chrome asks you to allow access to that server.
 
 ## Develop
 
